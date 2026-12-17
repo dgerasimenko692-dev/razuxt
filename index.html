@@ -31,13 +31,13 @@
   --btn-dark:var(--c2);--btn-mid:var(--c3);--btn-deep:var(--c1);
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background-color:#08131F;overscroll-behavior-y:none}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background-color:#16314A;overscroll-behavior-y:none}
 body{background:transparent;overscroll-behavior-y:none;color:var(--text-primary);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
-/* фиксированный фото-фон (без тёмной шторки, только лёгкая ледяная дымка) */
-body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;
-  background:linear-gradient(rgba(232,239,243,.15),rgba(232,239,243,.15)),var(--c5) url('bg.jpg') center center / cover no-repeat}
+/* фиксированный фото-фон: с запасом за края экрана (под чёлку и нижнюю панель) */
+body::before{content:"";position:fixed;top:-60px;left:0;right:0;height:calc(100vh + 120px);height:calc(100lvh + 120px);z-index:-1;pointer-events:none;
+  background:#16314A url('bg.jpg') center center / cover no-repeat;transform:scale(1.14)}
 @media (min-width:768px){
-  body::before{background:linear-gradient(rgba(232,239,243,.15),rgba(232,239,243,.15)),var(--c5) url('bg-desktop.jpg') center center / cover no-repeat}
+  body::before{background-image:url('bg-desktop.jpg');transform:scale(1.04)}
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -52,8 +52,8 @@ section{padding:44px 0;scroll-margin-top:72px}
 @media(min-width:768px){section{padding:64px 0}.sec-h{margin-bottom:30px}.sec-h p{font-size:16px}}
 
 /* surfaces: ледяное стекло Liquid Glass */
-.glass,.sec-h,.hero h1,.hero .sub,.steps li,.pg-title{background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);border:1.5px solid rgba(232,239,243,.75);box-shadow:var(--glass-shadow)}
-.sec-h,.hero h1,.hero .sub,.steps li,.pg-title{border-radius:var(--r)}
+.glass,.steps li{background:var(--glass);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);border:1.5px solid rgba(232,239,243,.75);box-shadow:var(--glass-shadow)}
+.steps li{border-radius:var(--r)}
 .card{position:relative;overflow:hidden;border-radius:var(--r);padding:20px;
   transition:transform .3s var(--ease),border-color .3s,background .3s}
 /* hover: стекло становится чуть светлее, кромка ярче */
@@ -160,16 +160,13 @@ body.open{overflow:hidden}
 .steps h3{font-size:19px;font-weight:700;margin:2px 0 8px}
 .steps p{font-size:14.5px;color:var(--text-secondary);max-width:32em}
 @media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr);gap:16px}}
-/* мобильный свайп-таймлайн «Как мы работаем» */
+/* мобильная вертикальная колонка «Как мы работаем» */
 @media(max-width:899px){
-  .steps{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px -16px;padding:4px 0 28px 20px;scroll-padding-left:20px}
-  .steps::-webkit-scrollbar{display:none}
-  .steps::after{content:"";flex:0 0 8px}
-  .steps li{flex:0 0 72%;scroll-snap-align:start;padding:58px 16px 16px}
+  .steps{grid-template-columns:minmax(0,1fr);gap:12px}
+  .steps li{min-width:0;padding:58px 16px 16px}
   .n{left:16px;top:14px;width:32px;height:32px;font-size:14px}
   .steps h3{font-size:17px;margin:0 0 6px}
   .steps p{font-size:13.5px;line-height:1.55}
-  .js .steps .rv{opacity:1;transform:none}
 }
 
 /* projects */
@@ -217,12 +214,12 @@ body.open{overflow:hidden}
 .view.out{opacity:0}
 .pg{padding-top:calc(18px + env(safe-area-inset-top,0px));padding-bottom:56px}
 .back{gap:6px;padding-left:12px}
-.pg-title{text-align:center;font-size:clamp(34px,8.5vw,68px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:22px auto 34px;padding:12px 28px;width:fit-content;max-width:100%;outline:none}
+.pg-title{text-align:center;font-size:clamp(34px,8.5vw,68px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:22px auto 34px;width:fit-content;max-width:100%;outline:none}
 .view.in .pg-title{animation:titleIn .9s var(--ease) .08s both}
 @keyframes titleIn{from{opacity:0;transform:translateY(16px);filter:blur(6px);letter-spacing:.01em}to{opacity:1;transform:none;filter:none;letter-spacing:-.03em}}
 .pg-cta{display:flex;justify-content:center;margin-top:28px}
 .pg-cta .btn{padding:15px 32px}
-@media(max-width:768px){.pg{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:44px}.pg-title{font-size:32px;margin:18px auto 22px;padding:10px 22px}.pg-cta{margin-top:20px}.pg-cta .btn{padding:11px 26px}}
+@media(max-width:768px){.pg{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:44px}.pg-title{font-size:32px;margin:18px auto 22px}.pg-cta{margin-top:20px}.pg-cta .btn{padding:11px 26px}}
 
 #contacts{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 #projects-view{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
@@ -265,12 +262,23 @@ body.open{overflow:hidden}
   .cb span{font-size:12px}
 }
 
-/* плашки под заголовки и вступительный текст */
-.sec-h{width:fit-content;max-width:100%;padding:14px 20px}
-.hero h1,.hero .sub{width:fit-content;max-width:100%;padding:16px 22px}
-.hero h1{max-width:min(17em,100%)}
-.hero .sub{max-width:min(34em,100%)}
-@media(max-width:768px){.sec-h,.hero h1,.hero .sub{padding:12px 16px}}
+/* заголовки и вступительный текст: чистый текст поверх пейзажа */
+.hero h1,.hero .sub,.sec-h h2,.sec-h p,.pg-title{color:#E8EFF3;text-shadow:0 2px 14px rgba(8,19,31,.75)}
+
+/* Liquid Glass только на карточках */
+main .card,.steps li{
+  background:linear-gradient(135deg,rgba(255,255,255,.22) 0%,rgba(232,239,243,.08) 100%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);
+  border:1px solid rgba(255,255,255,.45);border-top:1.5px solid rgba(255,255,255,.75);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.5),0 8px 28px rgba(8,19,31,.22);
+  --glass-hover:linear-gradient(135deg,rgba(255,255,255,.28) 0%,rgba(232,239,243,.12) 100%);
+  --border-hover:rgba(255,255,255,.8);
+  /* светлый текст, чтобы читался сквозь прозрачное стекло */
+  --text-primary:#E8EFF3;--text-secondary:#E8EFF3;--border-subtle:rgba(255,255,255,.35);
+  color:#E8EFF3;text-shadow:0 1px 8px rgba(8,19,31,.75)}
+main .chip span{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45)}
+main .chip input:checked+span{background:var(--btn-dark);border-color:#E8EFF3}
+.steps .n{color:#08131F;text-shadow:none}
 /* ≤480px: прячем дублирующую кнопку «Проекты» в шапке */
 @media(max-width:480px){.btn-proj{display:none}}
 ::selection{background:var(--c5);color:var(--c1)}
@@ -513,6 +521,8 @@ function calc(){
 $$('#fmt input,#mod input').forEach(i=>i.addEventListener('change',calc));
 calc();
 </script>
+
+
 
 
 
