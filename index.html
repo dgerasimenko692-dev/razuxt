@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#08131F">
+<meta name="theme-color" content="#08111A">
 <title>razuxt — современные сайты для бизнеса</title>
 <meta name="description" content="razuxt: лендинги, сайты-визитки и многостраничные сайты. Начинаем с бесплатного живого черновика без предоплаты.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --c1:#08131F;--c2:#16314A;--c3:#2E4F6B;--c4:#5F7F98;--c5:#A9BDC9;--c6:#E8EFF3;
+  --c1:#08111A;--c2:#16314A;--c3:#2E4F6B;--c4:#5F7F98;--c5:#A9BDC9;--c6:#E8EFF3;
   --text-primary:var(--c6);--text-secondary:var(--c5);--accent:var(--c6);
   --border-subtle:rgba(95,127,152,.22);--ease:cubic-bezier(.2,.7,.2,1);
 }
@@ -55,7 +55,7 @@ header{position:sticky;top:0;z-index:50;transition:transform .3s ease;will-chang
 body.on-projects header{display:none}
 
 /* drawer */
-.veil{position:fixed;inset:0;z-index:90;background:rgba(8,19,31,.4);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.veil{position:fixed;inset:0;z-index:90;background:rgba(8,17,26,.4);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
 .d-contacts .cb{border:1px solid rgba(95,127,152,.32);border-radius:999px;background:rgba(95,127,152,.08)}
 .drawer{position:fixed;top:0;right:0;bottom:0;z-index:100;width:min(90vw,400px);padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(32px + env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;
   background:rgba(22,49,74,.65);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-left:1px solid rgba(95,127,152,.32);border-radius:28px 0 0 28px;
@@ -230,7 +230,7 @@ body.open{overflow:hidden}
 }
 
 /* ===== Arctic Harbor ===== */
-header,main .card{background:rgba(22,49,74,.65);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(95,127,152,.45);border-top-color:rgba(169,189,201,.55);border-radius:28px;box-shadow:0 12px 32px rgba(8,19,31,.28)}
+header,main .card{background:rgba(22,49,74,.65);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(95,127,152,.45);border-top-color:rgba(169,189,201,.55);border-radius:28px;box-shadow:0 12px 32px rgba(8,17,26,.28)}
 main .card,.steps li{transform:translateZ(0);transition:opacity .7s var(--ease),transform .3s var(--ease),border-color .3s}
 .js .card.rv.in,.js .steps li.rv.in{transform:translateZ(0)}
 header{top:calc(8px + env(safe-area-inset-top,0px));margin:8px 10px 0}
@@ -238,22 +238,22 @@ header.hide{transition:transform .3s ease}
 @media(max-width:768px){header.hide{transform:translateY(calc(-100% - 24px - env(safe-area-inset-top,0px)))}}
 h1,h2,.hero h1,.sec-h h2,.pg-title,.logo{font-family:Montserrat,sans-serif;font-weight:500;letter-spacing:-.02em;color:#E8EFF3}
 h3,.card h3,.steps h3{font-weight:500;letter-spacing:0;color:#E8EFF3}
-.hero h1,.hero .sub,.sec-h h2,.sec-h p,.over,.pg-title{text-shadow:0 1px 3px rgba(8,19,31,.85),0 2px 22px rgba(8,19,31,.9)}
+.hero h1,.hero .sub,.sec-h h2,.sec-h p,.over,.pg-title{text-shadow:0 1px 3px rgba(8,17,26,.85),0 2px 22px rgba(8,17,26,.9)}
 .hero .sub,.sec-h p,.card p,.steps p,.card span,.res small{color:#A9BDC9}
 .cfg h3,.d-h,.res small,.fact span,.over{font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#A9BDC9}
 .over{margin-bottom:8px}
 @media(max-width:400px){.fact span{letter-spacing:.06em}}
 .fact b,.res b{font-weight:500;color:#E8EFF3}
-.ic{border-radius:999px;background:rgba(8,19,31,.45);border:1px solid #5F7F98;color:#5F7F98}
-.pv{border-radius:18px;border:1px solid rgba(95,127,152,.45);background:#08131F}
+.ic{border-radius:999px;background:rgba(8,17,26,.45);border:1px solid #5F7F98;color:#5F7F98}
+.pv{border-radius:18px;border:1px solid rgba(95,127,152,.45);background:#08111A}
 .n{background:#2E4F6B;border:1px solid #5F7F98;box-shadow:none;color:#E8EFF3}
 .d-nav a,.q,.res{border-color:rgba(95,127,152,.4)}
 .chip span{border:1px solid transparent;border-radius:999px;background:#2E4F6B;color:#E8EFF3}
 main .card .chip span{color:#E8EFF3}
-main .card .chip input:checked+span{background:#E8EFF3;color:#08131F;font-weight:600}
+main .card .chip input:checked+span{background:#E8EFF3;color:#08111A;font-weight:600}
 .btn:active{transform:scale(.97)}
 .btn-glass,.pbtn{background:rgba(46,79,107,.85);color:#E8EFF3;border-color:rgba(95,127,152,.45)}
-.btn-accent,.btn-discuss{position:relative;overflow:hidden;background:#E8EFF3;color:#08131F;font-weight:600;border-color:#E8EFF3}
+.btn-accent,.btn-discuss{position:relative;overflow:hidden;background:#E8EFF3;color:#08111A;font-weight:600;border-color:#E8EFF3}
 .card .btn-accent.pbtn{background:#2E4F6B;color:#E8EFF3;border-color:#5F7F98}
 .btn-accent:not(.pbtn)::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(169,189,201,.6) 50%,transparent 65%);transform:translateX(-100%);animation:shine 4.5s ease-in-out infinite;pointer-events:none}
 @keyframes shine{0%,60%{transform:translateX(-100%)}90%,100%{transform:translateX(100%)}}
@@ -262,12 +262,12 @@ main .card .chip input:checked+span{background:#E8EFF3;color:#08131F;font-weight
 .right .btn-sm{white-space:nowrap}
 @media(max-width:410px){header .bar{gap:6px;padding:0 12px}.right{gap:5px}.right .btn-sm{padding-left:9px;padding-right:9px;font-size:11.5px}}
 @media(max-width:350px){header .logo{font-size:14px}.right .btn-sm{padding-left:7px;padding-right:7px;font-size:10.5px}}
-::selection{background:#A9BDC9;color:#08131F}
-html,body{background-color:#08131F!important}
+::selection{background:#A9BDC9;color:#08111A}
+html,body{background-color:#08111A!important}
 body{isolation:isolate}
-.bg-fixed{position:fixed;top:-60px;left:0;width:100%;height:120vh;height:120lvh;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,#08131F 0%,rgba(8,19,31,0) 18%),url('bg.jpg') center center / cover no-repeat}
-@media(min-width:768px){.bg-fixed{background-image:linear-gradient(to bottom,#08131F 0%,rgba(8,19,31,0) 18%),url('bg-desktop.jpg')}}
-.bg-dimmer{position:fixed;inset:0;height:120lvh;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 20%,#16314A 0%,#08131F 85%);opacity:.22;will-change:opacity}
+.bg-fixed{position:fixed;top:-60px;left:0;width:100%;height:120vh;height:120lvh;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,#08111A 0%,rgba(8,17,26,0) 18%),url('bg.jpg') center center / cover no-repeat}
+@media(min-width:768px){.bg-fixed{background-image:linear-gradient(to bottom,#08111A 0%,rgba(8,17,26,0) 18%),url('bg-desktop.jpg')}}
+.bg-dimmer{position:fixed;inset:0;height:120lvh;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 20%,#16314A 0%,#08111A 85%);opacity:.22;will-change:opacity}
 
 /* тарифы */
 .plans,.why{display:grid;gap:12px}
@@ -275,10 +275,10 @@ body{isolation:isolate}
 .plan{display:flex;flex-direction:column;gap:10px}
 main .card.hot{border-color:#A9BDC9}
 .badge{align-self:flex-start;padding:3px 12px;border-radius:999px;background:#E8EFF3;font-size:11px;font-weight:600}
-main .card span.badge{color:#08131F}
+main .card span.badge{color:#08111A}
 .price{font-size:30px;font-weight:500;line-height:1.15;color:#E8EFF3}
 .plan .btn{margin-top:auto}
-.mock{height:132px;padding:10px;border-radius:16px;background:rgba(8,19,31,.55);border:1px solid rgba(95,127,152,.45);display:flex;flex-direction:column;gap:7px}
+.mock{height:132px;padding:10px;border-radius:16px;background:rgba(8,17,26,.55);border:1px solid rgba(95,127,152,.45);display:flex;flex-direction:column;gap:7px}
 .mock i{display:block;flex:none;height:8px;border-radius:8px;background:#2E4F6B}
 .mock i.t{width:55%;background:#E8EFF3}
 .mock i.m{width:80%;background:#5F7F98}
@@ -309,7 +309,7 @@ main .card .mock .note{color:#E8EFF3}
 .copied{min-height:1.4em;margin-top:8px;font-size:12.5px}
 
 /* футер */
-.foot{background:#08131F;border-top:1px solid rgba(95,127,152,.25);padding:40px 0 calc(90px + env(safe-area-inset-bottom));font-size:13.5px;color:#A9BDC9}
+.foot{background:#08111A;border-top:1px solid rgba(95,127,152,.25);padding:40px 0 calc(90px + env(safe-area-inset-bottom));font-size:13.5px;color:#A9BDC9}
 .foot .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px}
 .foot h4{margin-bottom:12px;font-size:11px;font-weight:500;letter-spacing:.18em;color:#5F7F98}
 .foot a,.foot span{display:block;padding:5px 0}
@@ -321,9 +321,9 @@ main .card .mock .note{color:#E8EFF3}
 @media(min-width:900px){
   header{position:static;margin:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:0;box-shadow:none;transform:none;will-change:auto}
   header .bar{height:0;max-width:none;padding:0}
-  header .logo{position:absolute;top:24px;left:32px;z-index:50;text-shadow:0 1px 10px rgba(8,19,31,.8)}
+  header .logo{position:absolute;top:24px;left:32px;z-index:50;text-shadow:0 1px 10px rgba(8,17,26,.8)}
   header .right{display:none}
-  .dock{display:flex;flex-direction:column;gap:4px;position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:100;width:88px;background:rgba(8,19,31,.46);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(95,127,152,.28);border-radius:32px;padding:12px 6px}
+  .dock{display:flex;flex-direction:column;gap:4px;position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:100;width:88px;background:rgba(8,17,26,.46);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(95,127,152,.28);border-radius:32px;padding:12px 6px}
   body.on-projects .dock,body.open .dock{display:none}
   .dock a,.dock button{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;padding:8px 2px;border-radius:18px;font-size:10px;font-weight:500;line-height:1.25;text-align:center;color:#E8EFF3;transition:background-color .2s}
   .dock a:hover,.dock button:hover{background:rgba(232,239,243,.16)}
@@ -350,7 +350,7 @@ main .card .mock .note{color:#E8EFF3}
 /* каскад и наведение */
 .js .rv{transition-delay:var(--d,0s)}
 .js main .card.rv,.js main .steps li.rv{transition:opacity .6s var(--ease) var(--d,0s),transform .4s var(--ease) var(--d,0s),border-color .3s,box-shadow .3s,background-color .3s}
-@media(hover:hover){.js main .card.rv.in:hover,.drawer .card:hover{transform:translateY(-4px);border-color:rgba(232,239,243,.55);box-shadow:0 14px 30px rgba(8,19,31,.45)}}
+@media(hover:hover){.js main .card.rv.in:hover,.drawer .card:hover{transform:translateY(-4px);border-color:rgba(232,239,243,.55);box-shadow:0 14px 30px rgba(8,17,26,.45)}}
 @media(hover:none){.js main .card.rv.in:active{border-color:rgba(232,239,243,.55)}}
 .send .btn{background:#2E4F6B;color:#E8EFF3;border:1px solid #5F7F98;font-weight:500}
 
@@ -388,7 +388,7 @@ main .card .mock .note{color:#E8EFF3}
 
 /* «Как мы работаем»: открытый таймлайн без карточек */
 .steps{gap:24px}
-main .steps li{position:relative;flex:0 0 clamp(240px,66vw,260px);min-width:240px;max-width:260px;padding:0;background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:0 1px 10px rgba(8,19,31,.9)}
+main .steps li{position:relative;flex:0 0 clamp(240px,66vw,260px);min-width:240px;max-width:260px;padding:0;background:none;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:0 1px 10px rgba(8,17,26,.9)}
 main .steps li::after{content:"";position:absolute;left:46px;right:-18px;top:17px;height:1px;background:rgba(95,127,152,.35)}
 main .steps li:last-child::after{right:0}
 .steps .n{position:static;width:36px;height:36px;margin-bottom:14px;background:#16314A;border:1px solid #5F7F98;color:#E8EFF3;text-shadow:none}
@@ -412,18 +412,6 @@ main .card.plan.own{grid-column:1/-1}
   .plan.own .price{font-size:16px}
 }
 
-/* контраст палитры по блокам */
-.bg-dimmer{background:#08131F}
-#formats .card,#included .card{background:rgba(22,49,74,.48);border:1px solid rgba(95,127,152,.45)}
-#formats .ic{color:#A9BDC9}
-#prices .card,#calc .cfg{background:rgba(46,79,107,.52);border:1px solid rgba(169,189,201,.45)}
-#prices .plan .btn{border-color:rgba(169,189,201,.6)}
-.plan .mock .note,.cfg .res{background:rgba(8,19,31,.68);border:1px solid #5F7F98}
-.cfg .res{border-radius:16px;padding:14px}
-.why>div+div{background:linear-gradient(160deg,#2E4F6B,#16314A);border-color:#A9BDC9}
-main .card .chip span{background:rgba(95,127,152,.35);color:#E8EFF3}
-main .card .chip input:checked+span{background:#E8EFF3;color:#08131F}
-
 /* кнопка меню */
 .burger.fab{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:16px;z-index:120;width:44px;height:44px;border-radius:50%;background:rgba(22,49,74,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(169,189,201,.4);display:block;color:#E8EFF3}
 .fab i{position:absolute;left:12px;width:18px;height:2px;border-radius:2px;background:currentColor;top:20px;transition:transform .3s var(--ease),opacity .2s}
@@ -438,6 +426,67 @@ body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(
 .btn:active,.send .btn:active,.chip span:active,.burger.fab:active,.burger:active,.q:active,.dock a:active,.dock button:active{transform:scale(.94)}
 @media(hover:hover){.js main .card.rv.in:hover,.drawer .card:hover{transform:translateY(-4px);border-color:rgba(232,239,243,.6)!important}}
 @media(hover:none){.js main .card.rv.in:not(.cfg):active{transform:translateY(-4px);border-color:rgba(232,239,243,.6)!important}}
+
+/* Deep Ocean: фон и свечение */
+.bg-dimmer{background:#08111A}
+.hero,#prices,#calc{position:relative}
+.hero::before,#prices::before,#calc::before{content:"";position:absolute;left:0;right:0;top:50%;height:min(900px,130%);transform:translateY(-50%);z-index:-1;pointer-events:none;background:radial-gradient(circle closest-side,rgba(95,127,152,.18) 0%,rgba(46,79,107,.06) 45%,transparent 70%)}
+.hero::before{top:30%}
+
+/* жидкое стекло */
+main .fact.card,main #prices .card,main #calc .cfg,main#projects-view .card,main #contacts .card{background:rgba(255,255,255,.045);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-top-color:rgba(255,255,255,.28);border-left-color:rgba(255,255,255,.2);box-shadow:0 12px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.15);text-shadow:none}
+
+/* открытые блоки без коробок */
+main #formats .card,main #included .card,main #why .card{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-top:1px solid rgba(255,255,255,.09);border-radius:0;box-shadow:none;padding:16px 0}
+main #why .why{padding:0!important;gap:0}
+.why>div{border:0;border-radius:0;padding:16px 12px 4px 0}
+.why>div+div{background:none;border:0;border-left:1px solid rgba(255,255,255,.09);padding:16px 0 4px 14px}
+.why li{border-color:rgba(255,255,255,.09)}
+#included .list{gap:0 24px}
+#included .list li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.09)}
+#formats .ic{background:none;border:1px solid rgba(255,255,255,.14);color:#A9BDC9}
+.steps .n{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.22)}
+main .steps li::after{background:rgba(255,255,255,.09)}
+.d-nav a,.q{border-color:rgba(255,255,255,.09)}
+.foot{border-top-color:rgba(255,255,255,.09)}
+@media(max-width:899px){header{background:rgba(8,17,26,.5);border-color:rgba(255,255,255,.12)}}
+
+/* типографика */
+h1,h2,h3,.hero h1,.sec-h h2,.pg-title,.logo,.card h3,.steps h3,.plan h3,main .steps h3{color:#FFF;font-weight:500;letter-spacing:-.02em}
+.sec-h h2{font-size:clamp(30px,5.5vw,52px);line-height:1.1}
+.hero h1{font-size:clamp(32px,6.5vw,60px);line-height:1.08}
+.hero .sub,.sec-h p,main .card p,main .steps p,.list,.why ul,.res-note,.copied,.foot{color:#8FA3B5;font-weight:400;line-height:1.55}
+main #prices .card p{line-height:1.55}
+.why>div+div ul{color:#FFF}
+.over{font-size:11px;letter-spacing:.2em;color:#5F7F98}
+@media(max-width:767px){.hero h1{font-size:28px}.sec-h h2{font-size:24px}}
+
+/* кнопки и чипсы */
+.btn-accent,.btn-discuss{background:#FFF;border-color:#FFF;color:#08111A;font-weight:600;border-radius:999px;box-shadow:0 0 24px rgba(169,189,201,.35)}
+.btn-accent:not(.pbtn):hover,.btn-discuss:hover{background:#FFF}
+.btn.btn-glass,.send .btn.btn-glass,.card .btn.pbtn{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);color:#FFF;border-radius:999px;box-shadow:none}
+.btn.btn-glass:hover,.send .btn.btn-glass:hover,.card .btn.pbtn:hover,.btn.btn-glass:active,.send .btn.btn-glass:active,.card .btn.pbtn:active{background:rgba(255,255,255,.1);box-shadow:0 0 24px rgba(169,189,201,.35)}
+main .card .chip span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);color:#FFF}
+main .card .chip input:checked+span{background:#FFF;border-color:#FFF;color:#08111A;font-weight:600;box-shadow:0 0 24px rgba(169,189,201,.35)}
+
+/* мини-превью и итог */
+.plan .mock{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
+.mock i{background:rgba(255,255,255,.14)}
+.plan .mock .note{background:rgba(8,17,26,.6);border:1px solid rgba(255,255,255,.18);color:#FFF}
+.cfg .res{background:rgba(8,17,26,.5);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px}
+
+/* Montserrat везде */
+body,button,input,textarea,select,h1,h2,h3,h4,.btn,.logo,.fact b,.res b,.price,.n,.d-nav a{font-family:'Montserrat',system-ui,sans-serif}
+
+/* светлый ледяной футер */
+.foot{background:#E8EFF3;color:#08131F;border:0;border-radius:28px 28px 0 0;padding:40px 0 calc(90px + env(safe-area-inset-bottom));font-weight:500}
+.foot a{color:#08131F;font-weight:500}
+.foot .logo{color:#08131F;font-weight:600}
+.foot h4{color:#5F7F98;font-weight:600}
+.foot span{color:#2E4F6B;font-weight:500}
+.foot :focus-visible{outline-color:#2E4F6B}
+@media(max-width:767px){.foot{padding-top:28px}}
+@media(min-width:900px){.dock{background:rgba(8,17,26,.82)}}
 </style>
 </head>
 <body>
@@ -486,7 +535,6 @@ body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(
   <div>
     <div class="faq"><button class="q" aria-expanded="false">Черновик правда бесплатный?<i></i></button><div class="a"><div><p>Да. Мы собираем рабочий концепт без предоплаты и присылаем ссылку. Платите, только если результат нравится и мы идём к финальной версии.</p></div></div></div>
     <div class="faq"><button class="q" aria-expanded="false">Сколько занимает сборка?<i></i></button><div class="a"><div><p>Визитка — 1–2 дня, лендинг — 2–3 дня, многостраничный сайт — 6–8 дней, редизайн — 2–3 дня.</p></div></div></div>
-    <div class="faq"><button class="q" aria-expanded="false">Как я получу готовый сайт и можно ли сделать ?<i></i></button><div class="a"><div><p>Мы передаём вам готовый архив с чистыми файлами сайта и простой инструкцией — вы сможете залить его на любой хостинг без абонентской платы. Если не хотите разбираться сами — при необходимости поможем с доменом и запуском .</p></div></div></div>
     <div class="faq"><button class="q" aria-expanded="false">У меня нет фото и текстов для сайта — что делать?<i></i></button><div class="a"><div><p>Соберём структуру, напишем продающие тексты под вашу нишу и подберём качественные визуалы сами. Если появятся ваши фото — добавим их в любой момент.</p></div></div></div>
     <div class="faq"><button class="q" aria-expanded="false">Как я смогу поменять цены или телефон после запуска?<i></i></button><div class="a"><div><p>Покажем, как легко править любые цифры и тексты, или оперативно внесём правки за вас по сообщению в мессенджер.</p></div></div></div>
   </div>
@@ -517,7 +565,7 @@ body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(
 <section id="formats"><div class="wrap">
   <div class="sec-h rv"><div class="over">Услуги</div><h2>Что мы делаем</h2></div>
   <div class="grid4">
-    <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 19l3.5-1 9-9a2 2 0 00-3-3l-9 9L5 19z"/><path d="M13 7l3 3"/></svg></div><h3>Лендинг </h3><p>Полноценный продающий сайт из 5–7 блоков: цепляющий оффер, прайс, выгоды, ответы на возражения и форма заявки, которая превращает посетителей в клиентов.</p></article>
+    <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 19l3.5-1 9-9a2 2 0 00-3-3l-9 9L5 19z"/><path d="M13 7l3 3"/></svg></div><h3>Лендинг с запуском</h3><p>Полноценный продающий сайт из 5–7 блоков: цепляющий оффер, прайс, выгоды, ответы на возражения и форма заявки, которая превращает посетителей в клиентов.</p></article>
     <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9.5h18M7 14h5"/></svg></div><h3>Сайт-визитка</h3><p>Компактная электронная карточка на 1–2 экрана: чем занимаетесь, адрес и кнопки мессенджеров. Подойдёт, чтобы просто дать ссылку клиенту.</p></article>
     <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>Многостраничный сайт</h3><p>Сайт компании с каталогом услуг, отдельными страницами разделов и структурой под поиск Google и Яндекс.</p></article>
     <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-14 5.3M4 12a8 8 0 0114-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Редизайн и кастом под задачу</h3><p>Обновление устаревшего сайта, перенос с конструкторов, подключение квизов и онлайн-записи.</p></article>
@@ -528,7 +576,7 @@ body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(
   <div class="sec-h rv"><div class="over">Тарифы</div><h2>Форматы и цены</h2><p>Ориентируемся на ваш бюджет — подберём оптимальное решение под любую задачу, а первый живой черновик сделаем бесплатно.</p></div>
   <div class="plans">
     <article class="card plan rv"><h3>Сайт-визитка</h3><div class="price">от 250 BYN</div><p>Срок: 1–2 дня. Компактная электронная карточка на 1–2 экрана: основная информация о вас, адрес и быстрые кнопки связи.</p><div class="mock" aria-hidden="true"><i class="t"></i><i class="m"></i><div class="row"><i class="on"></i><i></i><i></i></div><div class="note">Звонок · Telegram · WhatsApp · В 1 клик ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Визитка">Выбрать</a></article>
-    <article class="card plan rv"><h3>Лендинг </h3><div class="price">от 350 BYN</div><p>Срок: 2–3 дня. Полноценный продающий сайт на 5–7 экранов: оффер, прайс, выгоды, снятие возражений и форма заявки, которая закрывает в продажу.</p><div class="mock" aria-hidden="true"><i class="t"></i><i class="m"></i><div class="row"><i class="on"></i><i></i></div><div class="note">Новая заявка · +375 33 ••• •• 90 · Хочу расчёт ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Лендинг">Выбрать</a></article>
+    <article class="card plan rv"><h3>Лендинг с запуском</h3><div class="price">от 350 BYN</div><p>Срок: 2–3 дня. Полноценный продающий сайт на 5–7 экранов: оффер, прайс, выгоды, снятие возражений и форма заявки, которая закрывает в продажу.</p><div class="mock" aria-hidden="true"><i class="t"></i><i class="m"></i><div class="row"><i class="on"></i><i></i></div><div class="note">Новая заявка · +375 33 ••• •• 90 · Хочу расчёт ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Лендинг">Выбрать</a></article>
     <article class="card plan rv"><h3>Многостраничный сайт</h3><div class="price">от 450 BYN</div><p>Срок: 6–8 дней. Масштабный сайт с каталогом услуг или товаров, отдельными страницами разделов и выходом в поиск.</p><div class="mock" aria-hidden="true"><div class="row"><i class="on"></i><i></i><i></i><i></i></div><div class="row tiles"><i></i><i></i><i></i></div><div class="note">Каталог · Разделы · Поиск (SEO) ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Многостраничный">Выбрать</a></article>
     <article class="card plan rv"><h3>Редизайн и правки</h3><div class="price">от 250 BYN</div><p>Срок: 2–3 дня. Пересборка старого сайта под современный стиль, ускорение загрузки и адаптив под смартфоны.</p><div class="mock" aria-hidden="true"><i class="t"></i><div class="row tiles"><i></i><i class="on"></i></div><div class="note">Было → Стало · Конверсия ↑ ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Редизайн">Выбрать</a></article>
     <article class="card plan own rv"><h3>Своя идея</h3><div class="price">Индивидуально</div><p>Срок: по задаче · Нестандартный проект, сервис или особая задумка под ваш бюджет.</p><a class="btn btn-glass" href="#calc" data-pick="Своя идея">Выбрать</a></article>
@@ -536,7 +584,7 @@ body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(
 </div></section>
 
 <section id="included"><div class="wrap">
-  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под смартфоны, планшеты и ПК</li><li>Формы заявок и кнопки связи в Telegram, WhatsApp и Viber</li><li>Базовая SEO-настройка и высокая скорость загрузки</li><li>Передача готового архива файлов сайта с понятной инструкцией (при необходимости поможем запустить )</li><li>Передача всех файлов и полных прав на сайт вам</li></ul></div>
+  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под смартфоны, планшеты и ПК</li><li>Формы заявок и кнопки связи в Telegram, WhatsApp и Viber</li><li>Базовая SEO-настройка и высокая скорость загрузки</li><li>Передача готового архива файлов сайта с понятной инструкцией (при необходимости поможем с запуском)</li><li>Передача всех файлов и полных прав на сайт вам</li></ul></div>
 </div></section>
 
 <section id="process"><div class="wrap">
@@ -751,7 +799,7 @@ calc();
 
 /* затемнение фона при скролле: 0.22 → 0.94 за 560px */
 const dim=$('.bg-dimmer');let dimTick=false;
-function dimBg(){dimTick=false;dim.style.opacity=(.22+.72*Math.min(Math.max(scrollY,0)/560,1)).toFixed(3)}
+function dimBg(){dimTick=false;dim.style.opacity=(.22+.75*Math.min(Math.max(scrollY,0)/560,1)).toFixed(3)}
 addEventListener('scroll',()=>{if(!dimTick){dimTick=true;requestAnimationFrame(dimBg)}},{passive:true});
 dimBg();
 </script>
