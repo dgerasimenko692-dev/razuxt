@@ -353,7 +353,6 @@ main .card .mock .note{color:#E8EFF3}
 @media(hover:hover){.js main .card.rv.in:hover,.drawer .card:hover{transform:translateY(-4px);border-color:rgba(232,239,243,.55);box-shadow:0 14px 30px rgba(8,19,31,.45)}}
 @media(hover:none){.js main .card.rv.in:active{border-color:rgba(232,239,243,.55)}}
 .send .btn{background:#2E4F6B;color:#E8EFF3;border:1px solid #5F7F98;font-weight:500}
-.btn:active,.send .btn:active{transform:scale(.97)}
 
 /* телефоны: компактный масштаб */
 @media(max-width:767px){
@@ -412,6 +411,33 @@ main .card.plan.own{grid-column:1/-1}
   .plan .mock{height:92px;padding:6px;gap:4px}
   .plan.own .price{font-size:16px}
 }
+
+/* контраст палитры по блокам */
+.bg-dimmer{background:#08131F}
+#formats .card,#included .card{background:rgba(22,49,74,.48);border:1px solid rgba(95,127,152,.45)}
+#formats .ic{color:#A9BDC9}
+#prices .card,#calc .cfg{background:rgba(46,79,107,.52);border:1px solid rgba(169,189,201,.45)}
+#prices .plan .btn{border-color:rgba(169,189,201,.6)}
+.plan .mock .note,.cfg .res{background:rgba(8,19,31,.68);border:1px solid #5F7F98}
+.cfg .res{border-radius:16px;padding:14px}
+.why>div+div{background:linear-gradient(160deg,#2E4F6B,#16314A);border-color:#A9BDC9}
+main .card .chip span{background:rgba(95,127,152,.35);color:#E8EFF3}
+main .card .chip input:checked+span{background:#E8EFF3;color:#08131F}
+
+/* кнопка меню */
+.burger.fab{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:16px;z-index:120;width:44px;height:44px;border-radius:50%;background:rgba(22,49,74,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(169,189,201,.4);display:block;color:#E8EFF3}
+.fab i{position:absolute;left:12px;width:18px;height:2px;border-radius:2px;background:currentColor;top:20px;transition:transform .3s var(--ease),opacity .2s}
+.fab i:first-child{transform:translateY(-6px)}.fab i:last-child{transform:translateY(6px)}
+body.open .fab i:first-child{transform:rotate(45deg)}body.open .fab i:nth-child(2){opacity:0}body.open .fab i:last-child{transform:rotate(-45deg)}
+@media(max-width:899px){header .wrap.bar{padding-right:58px}#close{visibility:hidden}}
+@media(max-width:350px){header .right .btn-sm{font-size:10.5px}}
+@media(min-width:900px){.burger.fab{display:none}}
+
+/* нажатие и наведение */
+.btn,.send .btn,.chip span,.burger,.q,.dock a,.dock button{transition:transform .18s cubic-bezier(.22,1,.36,1),background-color .25s ease,box-shadow .25s ease}
+.btn:active,.send .btn:active,.chip span:active,.burger.fab:active,.burger:active,.q:active,.dock a:active,.dock button:active{transform:scale(.94)}
+@media(hover:hover){.js main .card.rv.in:hover,.drawer .card:hover{transform:translateY(-4px);border-color:rgba(232,239,243,.6)!important}}
+@media(hover:none){.js main .card.rv.in:not(.cfg):active{transform:translateY(-4px);border-color:rgba(232,239,243,.6)!important}}
 </style>
 </head>
 <body>
@@ -423,12 +449,10 @@ main .card.plan.own{grid-column:1/-1}
     <div class="right">
       <a class="btn btn-glass btn-sm btn-proj" href="#projects">Наши работы</a>
       <a class="btn btn-glass btn-sm btn-discuss" href="#contacts">Обсудить</a>
-      <button class="burger" id="open" aria-label="Открыть меню" aria-expanded="false">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 4.5h14M2 9h14M2 13.5h14"/></svg>
-      </button>
     </div>
   </div>
 </header>
+<button class="burger fab" id="open" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
 
 <nav class="dock" aria-label="Разделы">
   <a href="#formats" aria-label="Форматы"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Форматы</span></a>
@@ -461,8 +485,8 @@ main .card.plan.own{grid-column:1/-1}
   <div class="d-h">Частые вопросы</div>
   <div>
     <div class="faq"><button class="q" aria-expanded="false">Черновик правда бесплатный?<i></i></button><div class="a"><div><p>Да. Мы собираем рабочий концепт без предоплаты и присылаем ссылку. Платите, только если результат нравится и мы идём к финальной версии.</p></div></div></div>
-    <div class="faq"><button class="q" aria-expanded="false">Сколько занимает сборка?<i></i></button><div class="a"><div><p>Визитка — 1–2 дня, лендинг — 2–3 дня, многостраничный сайт — от 4 дней.</p></div></div></div>
-    <div class="faq"><button class="q" aria-expanded="false">Поможете с доменом и запуском?<i></i></button><div class="a"><div><p>Да. Поможем выбрать и зарегистрировать домен на ваше имя, подскажем оптимальный хостинг, подключим и настроим запуск так, чтобы сайт полностью принадлежал вам.</p></div></div></div>
+    <div class="faq"><button class="q" aria-expanded="false">Сколько занимает сборка?<i></i></button><div class="a"><div><p>Визитка — 1–2 дня, лендинг — 2–3 дня, многостраничный сайт — 6–8 дней, редизайн — 2–3 дня.</p></div></div></div>
+    <div class="faq"><button class="q" aria-expanded="false">Как я получу готовый сайт и можно ли сделать ?<i></i></button><div class="a"><div><p>Мы передаём вам готовый архив с чистыми файлами сайта и простой инструкцией — вы сможете залить его на любой хостинг без абонентской платы. Если не хотите разбираться сами — при необходимости поможем с доменом и запуском .</p></div></div></div>
     <div class="faq"><button class="q" aria-expanded="false">У меня нет фото и текстов для сайта — что делать?<i></i></button><div class="a"><div><p>Соберём структуру, напишем продающие тексты под вашу нишу и подберём качественные визуалы сами. Если появятся ваши фото — добавим их в любой момент.</p></div></div></div>
     <div class="faq"><button class="q" aria-expanded="false">Как я смогу поменять цены или телефон после запуска?<i></i></button><div class="a"><div><p>Покажем, как легко править любые цифры и тексты, или оперативно внесём правки за вас по сообщению в мессенджер.</p></div></div></div>
   </div>
@@ -485,7 +509,7 @@ main .card.plan.own{grid-column:1/-1}
   </div>
   <div class="facts rv">
     <div class="fact card glass"><b>0 BYN</b><span>за первый черновик</span></div>
-    <div class="fact card glass"><b>от 2 дней</b><span>срок сборки</span></div>
+    <div class="fact card glass"><b>от 1 дня</b><span>срок сборки</span></div>
     <div class="fact card glass"><b>100%</b><span>адаптив под смартфоны</span></div>
   </div>
 </div>
@@ -512,7 +536,7 @@ main .card.plan.own{grid-column:1/-1}
 </div></section>
 
 <section id="included"><div class="wrap">
-  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под смартфоны, планшеты и ПК</li><li>Формы заявок и кнопки связи в Telegram, WhatsApp и Viber</li><li>Базовая SEO-настройка и высокая скорость загрузки</li><li>Помощь с подключением домена и запуском</li><li>Передача всех файлов и полных прав на сайт вам</li></ul></div>
+  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под смартфоны, планшеты и ПК</li><li>Формы заявок и кнопки связи в Telegram, WhatsApp и Viber</li><li>Базовая SEO-настройка и высокая скорость загрузки</li><li>Передача готового архива файлов сайта с понятной инструкцией (при необходимости поможем запустить )</li><li>Передача всех файлов и полных прав на сайт вам</li></ul></div>
 </div></section>
 
 <section id="process"><div class="wrap">
@@ -529,7 +553,7 @@ main .card.plan.own{grid-column:1/-1}
   <div class="sec-h rv"><div class="over">Сравнение</div><h2>Почему razuxt</h2></div>
   <div class="card why rv">
     <div><h3>Обычная студия</h3><ul><li>Предоплата 50–100% до старта</li><li>Сроки разработки 2–4 недели</li><li>Стоимость от 1 500 BYN</li></ul></div>
-    <div><h3>razuxt</h3><ul><li>0 BYN — сначала бесплатный живой черновик</li><li>Запуск готового сайта за 2–3 дня</li><li>Честная цена от 250 BYN</li><li>Прямая связь без менеджеров</li></ul></div>
+    <div><h3>razuxt</h3><ul><li>0 BYN — сначала бесплатный живой черновик</li><li>Запуск лендинга за 2–3 дня</li><li>Честная цена от 250 BYN</li><li>Прямая связь без менеджеров</li></ul></div>
   </div>
 </div></section>
 
@@ -609,8 +633,9 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 
 /* drawer */
 const body=document.body,dr=$('#drawer'),op=$('#open');
-function setDrawer(v){body.classList.toggle('open',v);dr.setAttribute('aria-hidden',!v);op.setAttribute('aria-expanded',v)}
-op.onclick=$('#open-dock').onclick=()=>setDrawer(true);
+function setDrawer(v){body.classList.toggle('open',v);dr.setAttribute('aria-hidden',!v);op.setAttribute('aria-expanded',v);op.setAttribute('aria-label',v?'Закрыть меню':'Открыть меню')}
+op.onclick=()=>setDrawer(!body.classList.contains('open'));$('#open-dock').onclick=()=>setDrawer(true);
+document.addEventListener('touchstart',()=>{},{passive:true});
 $('#close').onclick=$('#veil').onclick=()=>setDrawer(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setDrawer(false)});
 $$('.d-nav a').forEach(a=>a.addEventListener('click',()=>setDrawer(false)));
