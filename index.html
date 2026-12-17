@@ -487,6 +487,15 @@ body,button,input,textarea,select,h1,h2,h3,h4,.btn,.logo,.fact b,.res b,.price,.
 .foot :focus-visible{outline-color:#2E4F6B}
 @media(max-width:767px){.foot{padding-top:28px}}
 @media(min-width:900px){.dock{background:rgba(8,17,26,.82)}}
+
+/* световая виньетка Arctic Harbor */
+.bg-dimmer{opacity:.18;height:100vh;height:100lvh;background:radial-gradient(ellipse 60% 24% at 100% 0%,rgba(232,239,243,.42) 0%,rgba(169,189,201,.22) 32%,rgba(169,189,201,0) 72%),radial-gradient(ellipse 120% 70% at 0% 100%,#03070C 0%,rgba(3,7,12,.85) 35%,rgba(3,7,12,0) 72%),radial-gradient(ellipse 100% 75% at 50% 48%,#16314A 0%,#08131F 100%)}
+@media(min-width:900px){.bg-dimmer{background:radial-gradient(ellipse 36% 60% at 100% 0%,rgba(232,239,243,.42) 0%,rgba(169,189,201,.22) 34%,rgba(169,189,201,0) 74%),radial-gradient(ellipse 80% 90% at 0% 100%,#03070C 0%,rgba(3,7,12,.85) 35%,rgba(3,7,12,0) 72%),radial-gradient(ellipse 80% 90% at 50% 48%,#16314A 0%,#08131F 100%)}}
+
+/* вводный текст и бюджет */
+.hero p.sub{color:#FFFFFF;text-shadow:0 2px 10px rgba(8,19,31,.95),0 4px 24px rgba(8,19,31,.85)}
+main .sec-h .budget,main .card .budget{display:block;width:fit-content;max-width:100%;margin:0 0 10px;padding:10px 16px;border-radius:20px;background:#16314A;border:1px solid #A9BDC9;color:#E8EFF3;font-size:14px;font-weight:500;line-height:1.45;text-shadow:none}
+@media(max-width:767px){main .sec-h .budget,main .card .budget{font-size:12.5px;padding:9px 13px}}
 </style>
 </head>
 <body>
@@ -573,18 +582,18 @@ body,button,input,textarea,select,h1,h2,h3,h4,.btn,.logo,.fact b,.res b,.price,.
 </div></section>
 
 <section id="prices"><div class="wrap">
-  <div class="sec-h rv"><div class="over">Тарифы</div><h2>Форматы и цены</h2><p>Ориентируемся на ваш бюджет — подберём оптимальное решение под любую задачу, а первый живой черновик сделаем бесплатно.</p></div>
+  <div class="sec-h rv"><div class="over">Тарифы</div><h2>Форматы и цены</h2><p><span class="budget">Ориентируемся на ваш бюджет — подберём оптимальное решение под любую задачу</span>Первый живой черновик сделаем бесплатно.</p></div>
   <div class="plans">
     <article class="card plan rv"><h3>Сайт-визитка</h3><div class="price">от 250 BYN</div><p>Срок: 1–2 дня. Компактная электронная карточка на 1–2 экрана: основная информация о вас, адрес и быстрые кнопки связи.</p><div class="mock" aria-hidden="true"><i class="t"></i><i class="m"></i><div class="row"><i class="on"></i><i></i><i></i></div><div class="note">Звонок · Telegram · WhatsApp · В 1 клик ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Визитка">Выбрать</a></article>
     <article class="card plan rv"><h3>Лендинг с запуском</h3><div class="price">от 350 BYN</div><p>Срок: 2–3 дня. Полноценный продающий сайт на 5–7 экранов: оффер, прайс, выгоды, снятие возражений и форма заявки, которая закрывает в продажу.</p><div class="mock" aria-hidden="true"><i class="t"></i><i class="m"></i><div class="row"><i class="on"></i><i></i></div><div class="note">Новая заявка · +375 33 ••• •• 90 · Хочу расчёт ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Лендинг">Выбрать</a></article>
     <article class="card plan rv"><h3>Многостраничный сайт</h3><div class="price">от 450 BYN</div><p>Срок: 6–8 дней. Масштабный сайт с каталогом услуг или товаров, отдельными страницами разделов и выходом в поиск.</p><div class="mock" aria-hidden="true"><div class="row"><i class="on"></i><i></i><i></i><i></i></div><div class="row tiles"><i></i><i></i><i></i></div><div class="note">Каталог · Разделы · Поиск (SEO) ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Многостраничный">Выбрать</a></article>
-    <article class="card plan rv"><h3>Редизайн и правки</h3><div class="price">от 250 BYN</div><p>Срок: 2–3 дня. Пересборка старого сайта под современный стиль, ускорение загрузки и адаптив под смартфоны.</p><div class="mock" aria-hidden="true"><i class="t"></i><div class="row tiles"><i></i><i class="on"></i></div><div class="note">Было → Стало · Конверсия ↑ ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Редизайн">Выбрать</a></article>
+    <article class="card plan rv"><h3>Редизайн и правки</h3><div class="price">Договоримся</div><p>Срок: 2–3 дня. Пересборка старого сайта под современный стиль, ускорение загрузки и адаптив под смартфоны.</p><div class="mock" aria-hidden="true"><i class="t"></i><div class="row tiles"><i></i><i class="on"></i></div><div class="note">Было → Стало · Конверсия ↑ ✓</div></div><a class="btn btn-glass" href="#calc" data-pick="Редизайн">Выбрать</a></article>
     <article class="card plan own rv"><h3>Своя идея</h3><div class="price">Индивидуально</div><p>Срок: по задаче · Нестандартный проект, сервис или особая задумка под ваш бюджет.</p><a class="btn btn-glass" href="#calc" data-pick="Своя идея">Выбрать</a></article>
   </div>
 </div></section>
 
 <section id="included"><div class="wrap">
-  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под смартфоны, планшеты и ПК</li><li>Формы заявок и кнопки связи в Telegram, WhatsApp и Viber</li><li>Базовая SEO-настройка и высокая скорость загрузки</li><li>Передача готового архива файлов сайта с понятной инструкцией (при необходимости поможем с запуском)</li><li>Передача всех файлов и полных прав на сайт вам</li></ul></div>
+  <div class="card inc rv"><h3>Что уже включено в стоимость</h3><ul class="list"><li>Адаптив под все устройства</li><li>Кнопки связи в мессенджеры</li><li>Высокая скорость загрузки</li><li>Передача готового архива файлов с инструкцией</li></ul></div>
 </div></section>
 
 <section id="process"><div class="wrap">
@@ -601,7 +610,7 @@ body,button,input,textarea,select,h1,h2,h3,h4,.btn,.logo,.fact b,.res b,.price,.
   <div class="sec-h rv"><div class="over">Сравнение</div><h2>Почему razuxt</h2></div>
   <div class="card why rv">
     <div><h3>Обычная студия</h3><ul><li>Предоплата 50–100% до старта</li><li>Сроки разработки 2–4 недели</li><li>Стоимость от 1 500 BYN</li></ul></div>
-    <div><h3>razuxt</h3><ul><li>0 BYN — сначала бесплатный живой черновик</li><li>Запуск лендинга за 2–3 дня</li><li>Честная цена от 250 BYN</li><li>Прямая связь без менеджеров</li></ul></div>
+    <div><h3>razuxt</h3><ul><li>0 BYN — сначала бесплатный живой черновик</li><li>Быстрый запуск готового сайта (от 1–2 дней)</li><li>Честная цена от 250 BYN</li><li>Прямая связь без менеджеров</li></ul></div>
   </div>
 </div></section>
 
@@ -613,21 +622,22 @@ body,button,input,textarea,select,h1,h2,h3,h4,.btn,.logo,.fact b,.res b,.price,.
       <label class="chip"><input type="radio" name="f" value="Визитка" data-p="250" data-lo="1" data-hi="2"><span>Визитка</span></label>
       <label class="chip"><input type="radio" name="f" value="Лендинг" data-p="350" data-lo="2" data-hi="3" checked><span>Лендинг</span></label>
       <label class="chip"><input type="radio" name="f" value="Многостраничный" data-p="450" data-lo="6" data-hi="8"><span>Многостраничный</span></label>
-      <label class="chip"><input type="radio" name="f" value="Редизайн" data-p="250" data-lo="2" data-hi="3"><span>Редизайн</span></label>
+      <label class="chip"><input type="radio" name="f" value="Редизайн" data-p="0" data-lo="2" data-hi="3"><span>Редизайн</span></label>
       <label class="chip"><input type="radio" name="f" value="Своя идея"><span>Своя идея</span></label>
     </div>
     <h3>Какие дополнения вам нужны</h3>
     <div class="chips" id="mod">
-      <label class="chip"><input type="checkbox" value="Квиз-калькулятор" data-p="50"><span>Квиз-калькулятор (+50 BYN)</span></label>
+      <label class="chip"><input type="checkbox" value="Квиз-калькулятор" data-p="40"><span>Квиз-калькулятор (+40 BYN)</span></label>
+      <label class="chip"><input type="checkbox" value="Базовая SEO-настройка" data-p="50"><span>Базовая SEO-настройка (+50 BYN)</span></label>
       <label class="chip"><input type="checkbox" value="Онлайн-запись в Google Таблицу" data-p="50"><span>Онлайн-запись в Google Таблицу (+50 BYN)</span></label>
       <label class="chip"><input type="checkbox" value="Карта проезда и отзывы" data-p="30"><span>Карта проезда и отзывы (+30 BYN)</span></label>
-      <label class="chip"><input type="checkbox" value="Своё дополнение (обсудим отдельно)" data-p="0"><span>Своё дополнение (обсудим отдельно)</span></label>
+      <label class="chip"><input type="checkbox" value="Своё дополнение (индивидуально)" data-p="0"><span>Своё дополнение (индивидуально)</span></label>
     </div>
     <div class="res" aria-live="polite">
       <div><small>Ориентировочный срок</small><b id="term"></b></div>
       <div><small>Ориентировочная стоимость</small><b id="price"></b></div>
     </div>
-    <p class="res-note">Можем ориентироваться на ваш бюджет — просто напишите комфортную сумму при обсуждении.</p>
+    <div class="res-note"><span class="budget">Ориентируемся на ваш бюджет — подберём оптимальное решение под любую задачу</span>Просто напишите комфортную сумму при обсуждении.</div>
     <div class="send">
       <a class="btn btn-glass" id="go" target="_blank" rel="noopener" href="https://t.me/+375336446690">Написать в Telegram</a>
       <a class="btn btn-glass" id="go-wa" target="_blank" rel="noopener" href="https://wa.me/375336446690">Написать в WhatsApp</a>
@@ -777,7 +787,8 @@ let msg='';
 function calc(){
   const f=$('input[name=f]:checked'),mods=$$('#mod input:checked');
   const own=f.value==='Своя идея';
-  const price=own?'по вашему бюджету':'от '+mods.reduce((n,i)=>n+Number(i.dataset.p),Number(f.dataset.p))+' BYN';
+  const extra=mods.reduce((n,i)=>n+Number(i.dataset.p),0);
+  const price=own?'по вашему бюджету':f.value==='Редизайн'?'договоримся'+(extra?' + '+extra+' BYN за дополнения':''):'от '+(Number(f.dataset.p)+extra)+' BYN';
   const add=mods.length>=2?1:0;
   const term=own?'индивидуально':Math.min(Number(f.dataset.lo)+add,9)+'–'+Math.min(Number(f.dataset.hi)+add,9)+' дн.';
   $('#term').textContent=term;$('#price').textContent=price;
@@ -799,7 +810,7 @@ calc();
 
 /* затемнение фона при скролле: 0.22 → 0.94 за 560px */
 const dim=$('.bg-dimmer');let dimTick=false;
-function dimBg(){dimTick=false;dim.style.opacity=(.22+.75*Math.min(Math.max(scrollY,0)/560,1)).toFixed(3)}
+function dimBg(){dimTick=false;const t=Math.min(Math.max(scrollY-150,0)/450,1);dim.style.opacity=(.18+.78*t*t*(3-2*t)).toFixed(3)}
 addEventListener('scroll',()=>{if(!dimTick){dimTick=true;requestAnimationFrame(dimBg)}},{passive:true});
 dimBg();
 </script>
